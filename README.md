@@ -1,6 +1,6 @@
-# Arpía API - Sistema de Monitoreo de Vehículos
+# Sistema de Monitoreo de Vehículos
 
-Este es el backend del sistema Arpía, construido con **FastAPI**. Proporciona una API robusta para la gestión de detectores, tipos de vehículos y el registro masivo de detecciones.
+Este es el backend del sistema , construido con **FastAPI**. Proporciona una API robusta para la gestión de detectores, tipos de vehículos y el registro masivo de detecciones.
 
 ## Requisitos Previos
 
@@ -13,7 +13,7 @@ Este es el backend del sistema Arpía, construido con **FastAPI**. Proporciona u
 1. **Clonar el repositorio:**
    ```bash
    git clone <url-del-repositorio>
-   cd api-dashboard
+   cd ia_detecction
    ```
 
 2. **Crear y activar un entorno virtual:**
